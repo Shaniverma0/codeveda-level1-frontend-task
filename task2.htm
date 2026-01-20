@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Form</title>
+  <link rel="stylesheet" href="task2.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>Register</h2>
+
+    <form id="myForm">
+      <div class="field">
+        <input type="text" id="name" placeholder="Full Name">
+        <small class="error"></small>
+      </div>
+
+      <div class="field">
+        <input type="email" id="email" placeholder="Email Address">
+        <small class="error"></small>
+      </div>
+
+      <div class="field">
+        <input type="tel" id="phone" placeholder="Phone Number">
+        <small class="error"></small>
+      </div>
+
+      <div class="field">
+        <input type="password" id="password" placeholder="Password">
+        <small class="error"></small>
+      </div>
+
+      <button type="submit">Submit</button>
+      <p id="success"></p>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
